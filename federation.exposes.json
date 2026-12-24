@@ -1,0 +1,18 @@
+{
+	"./components": "./src/components/index.ts",
+	"./constants": "./src/constants/index.ts",
+	"./drawers": "./src/drawers/index.ts",
+	"./fetch": "./src/fetch/index.ts",
+	"./helpers": "./src/helpers/index.ts",
+	"./hooks": "./src/hooks/index.ts",
+	"./i18n": "./src/i18n/index.ts",
+	"./icons": "./src/icons/index.ts",
+	"./mocks": "./src/mocks/index.ts",
+	"./modals": "./src/modals/index.ts",
+	"./navigation": "./src/navigation/index.ts",
+	"./standalone": "./src/standalone/index.ts",
+	"./stores": "./src/store/index.ts",
+	"./theme": "./src/theme/index.ts",
+	"./types": "./src/types/index.ts",
+	"./utils": "./src/utils/index.ts"
+}

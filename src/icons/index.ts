@@ -1,0 +1,20 @@
+// Curated icon set: apps import icons from shared/icons, never from @tabler/icons-react directly.
+export {
+	IconAlertTriangle,
+	IconArrowLeft,
+	IconCheck,
+	IconChevronRight,
+	IconDeviceDesktop,
+	IconEdit,
+	IconLanguage,
+	IconLogout,
+	IconMoon,
+	IconPackage,
+	IconPlus,
+	IconRefresh,
+	IconSearch,
+	IconShoppingCart,
+	IconSun,
+	IconTrash,
+	IconUser,
+} from "@tabler/icons-react";
