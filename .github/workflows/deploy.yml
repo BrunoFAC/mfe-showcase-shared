@@ -35,7 +35,7 @@ jobs:
       - run: npm test
       # assetPrefix "auto": chunks and mf-manifest.json resolve from /mfe-showcase-shared/ itself.
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: shared/dist
 
